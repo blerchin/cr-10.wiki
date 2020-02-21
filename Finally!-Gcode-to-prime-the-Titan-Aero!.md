@@ -1,3 +1,4 @@
+```
 M104 S[first_layer_temperature]
 G28 ;Auto Home
 G29 ;Level Bed
@@ -11,3 +12,4 @@ G1 F30 E18 Z10
 G1 Z20 F6000
 G1 X400 Y400
 G92 E0
+```
